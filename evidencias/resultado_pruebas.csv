@@ -1,0 +1,20 @@
+﻿archivo,grupo,fruta_real,fruta_predicha,confianza,estado_real,estado_predicho,accion,fruta_correcta
+imagenes_prueba/nueva_01.jpg,B,frutilla,frutilla,0.848,,no evaluado,Revisión manual del estado (sin datos de calidad para esta fruta),si
+imagenes_prueba/nueva_02.jpg,B,platano,platano,0.975,buena,buena,Mantener a la venta,si
+imagenes_prueba/nueva_03.jpg,B,platano,platano,0.965,mala,mala,Retirar de la góndola: derivar a jugos o compost,si
+imagenes_prueba/nueva_04.jpg,B,naranja,manzana,0.781,buena,buena,Mantener a la venta,no
+imagenes_prueba/nueva_05.jpg,B,naranja,naranja,0.506,mala,no evaluado,Revisión manual: producto fuera del catálogo o foto dudosa,si
+imagenes_prueba/nueva_06.jpg,B,naranja,naranja,0.706,mala,mala,Retirar de la góndola: derivar a jugos o compost,si
+imagenes_prueba/nueva_07.jpg,B,manzana,manzana,0.455,buena,no evaluado,Revisión manual: producto fuera del catálogo o foto dudosa,si
+imagenes_prueba/nueva_08.jpg,B,naranja,manzana,0.847,buena,buena,Mantener a la venta,no
+imagenes_prueba/nueva_09.jpg,B,manzana,manzana,0.912,mala,mala,Retirar de la góndola: derivar a jugos o compost,si
+imagenes_prueba/nueva_10.jpg,E,otro,manzana,0.661,,buena,Mantener a la venta,no
+imagenes_prueba/nueva_11.jpg,B,platano,platano,0.993,buena,buena,Mantener a la venta,si
+imagenes_prueba/nueva_12.jpg,E,otro,manzana,0.828,,buena,Mantener a la venta,no
+imagenes_prueba/nueva_13.jpg,B,platano,platano,0.974,mala,mala,Retirar de la góndola: derivar a jugos o compost,si
+imagenes_prueba/nueva_14.jpg,B,manzana,manzana,0.953,mala,mala,Retirar de la góndola: derivar a jugos o compost,si
+imagenes_prueba/nueva_15.jpg,B,manzana,manzana,0.880,buena,buena,Mantener a la venta,si
+imagenes_prueba/nueva_02_oscura.jpg,C,platano,platano,0.997,buena,mala,Retirar de la góndola: derivar a jugos o compost,si
+imagenes_prueba/nueva_02_borrosa.jpg,C,platano,platano,0.514,buena,no evaluado,Revisión manual: producto fuera del catálogo o foto dudosa,si
+imagenes_prueba/nueva_02_girada.jpg,C,platano,platano,0.978,buena,buena,Mantener a la venta,si
+imagenes_prueba/archivo_danado.png,D,error,error,0.000,,no evaluado,Archivo rechazado,si

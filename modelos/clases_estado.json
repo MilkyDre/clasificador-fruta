@@ -1,0 +1,13 @@
+{
+  "tarea": "estado",
+  "clases": [
+    "buena",
+    "mala"
+  ],
+  "tamano_imagen": [
+    160,
+    160
+  ],
+  "experimento": "exp02_mobilenet",
+  "umbral_mala": 0.45
+}

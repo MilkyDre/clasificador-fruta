@@ -1,0 +1,16 @@
+{
+  "tarea": "tipo",
+  "clases": [
+    "frutilla",
+    "manzana",
+    "naranja",
+    "otro",
+    "platano"
+  ],
+  "tamano_imagen": [
+    160,
+    160
+  ],
+  "experimento": "exp03_mobilenet_ft",
+  "umbral_mala": null
+}

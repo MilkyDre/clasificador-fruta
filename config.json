@@ -1,0 +1,7 @@
+{
+  "confianza_minima_tipo": 0.60,
+  "frutas_con_estado": ["manzana", "platano", "naranja"],
+  "umbral_mala_por_defecto": 0.5,
+  "modelo_tipo": {"modelo": "modelos/modelo_tipo.keras", "clases": "modelos/clases_tipo.json"},
+  "modelo_estado": {"modelo": "modelos/modelo_estado.keras", "clases": "modelos/clases_estado.json"}
+}
