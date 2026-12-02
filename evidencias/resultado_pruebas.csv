@@ -18,3 +18,5 @@ imagenes_prueba/nueva_02_oscura.jpg,C,platano,platano,0.997,buena,mala,Retirar d
 imagenes_prueba/nueva_02_borrosa.jpg,C,platano,platano,0.514,buena,no evaluado,Revisión manual: producto fuera del catálogo o foto dudosa,si
 imagenes_prueba/nueva_02_girada.jpg,C,platano,platano,0.978,buena,buena,Mantener a la venta,si
 imagenes_prueba/archivo_danado.png,D,error,error,0.000,,no evaluado,Archivo rechazado,si
+imagenes_prueba/no_es_imagen.txt,D,error,error,0.000,,no evaluado,Archivo rechazado,si
+imagenes_prueba/animacion.gif,D,error,error,0.000,,no evaluado,Archivo rechazado,si
